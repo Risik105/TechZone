@@ -1,0 +1,99 @@
+.page-content {
+  padding: 40px 0 120px;
+}
+
+.page-content__title {
+  font-size: 40px;
+  line-height: 120%;
+  font-weight: 500;
+  margin: 0 0 59px 0;
+  text-align: center;
+}
+
+.achievements {
+  display: flex;
+  list-style: none;
+  width: 100%;
+  margin: 0 0 120px;
+  padding: 40px 50px;
+  gap: 0 70px;
+  background-color: #28292d;
+  border-radius: 20px;
+}
+
+.achievements__item {
+  width: 33.33%;
+}
+
+.achievements__box {
+  display: flex;
+  flex-direction: column;
+}
+
+.achievements__box--accent .achievements__number {
+  color: #54e9a1;
+}
+
+.achievements__box--accent .achievements__note {
+  color: #54e9a1;
+}
+
+.achievements__number {
+  display: block;
+  font-size: 70px;
+  line-height: 100%;
+  color: #26aa9a;
+  margin: 0 0 5px;
+}
+
+.achievements__note {
+  display: block;
+  font-size: 14px;
+  line-height: 143%;
+  color: #26aa9a;
+  margin: 0 0 15px;
+}
+
+.achievements__text {
+  font-size: 14px;
+  line-height: 143%;
+  margin: 0;
+}
+
+.about-company {
+  display: flex;
+  gap: 0 100px;
+}
+
+.about-company__img {
+  height: 100%;
+}
+
+.about-company__title {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 121%;
+  color: #26aa9a;
+  margin: 0 0 20px;
+}
+
+.about-company__text {
+  font-size: 15px;
+  line-height: 147%;
+  margin: 0 0 20px;
+}
+
+.about-company__text--second {
+  margin: 0 0 40px;
+}
+
+.about-company__link {
+  display: block;
+  width: 180px;
+  font-size: 14px;
+  line-height: 143%;
+  text-align: center;
+  padding: 14px;
+  border: 2px solid #26aa9a;
+  border-radius: 8px;
+}

@@ -1,0 +1,133 @@
+.product-card {
+    display: flex;
+    padding: 10px;
+    border-radius: 12px;
+    gap: 0 50px;
+    background-color: #28292d;
+    box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.2);
+}
+
+.product-card--flat {
+    flex-direction: column;
+    padding: 20px;
+    height: 100%;
+}
+
+.product-card__img {
+    border-radius: 12px;
+    height: 100%;
+}
+
+.product-card--flat .product-card__img {
+    margin: 0 0 30px;
+    width: 100%;
+    height: 240px;
+}
+
+.product-card__wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    width: 540px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, rgba(38, 170, 154, 0.2) 0%, rgba(38, 170, 154, 0.6) 100%);
+}
+
+.product-card--flat .product-card__wrapper {
+    width: 100%;
+    padding: 0;
+    background: unset;
+}
+
+.product-card__wrapper-header {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 15px;
+}
+
+.product-card__wrapper-header-text {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 130%;
+}
+
+.product-card--flat .product-card__wrapper-header-text {
+    font-size: 16px;
+    line-height: 137%;
+}
+
+.product-card__descr {
+    margin: 0;
+    font-size: 14px;
+    line-height: 143%;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.product-card--flat .product-card__descr {
+    margin: 0 0 35px;
+}
+
+.product-card__info {
+    display: flex;
+    width: 200px;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.product-card--flat .product-card__info {
+    width: 100%;
+    padding: 0;
+    align-items: flex-start;
+    margin: auto 0 0;
+}
+
+.product-card__price {
+    font-size: 24px;
+    line-height: 117%;
+    color: #26aa9a;
+    margin: 0 0 20px;
+}
+
+.product-card__links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px 0;
+    margin: 0 0 20px;
+}
+
+.product-card--flat .product-card__links {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.product-card__link {
+    display: block;
+    width: 200px;
+    font-size: 14px;
+    line-height: 143%;
+    border-radius: 8px;
+    text-align: center;
+    padding: 14px;
+    border: 2px solid #26aa9a;
+}
+
+.product-card--flat .product-card__link {
+    width: 50%;
+}
+
+.product-card__link--secondary {
+    border-color: transparent;
+    background-color: #26aa9a;
+    color: #1f2023;
+}
+
+.product-card__delivery {
+    font-size: 14px;
+    line-height: 143%;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: center;
+}

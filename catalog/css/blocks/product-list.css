@@ -1,0 +1,20 @@
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+    margin: 0 0 120px;
+    padding: 0;
+    list-style: none;
+}
+
+.product-list--flat {
+    flex-direction: row;
+    gap: 30px 30px;
+    flex-wrap: wrap;
+    margin: 0;
+    width: 100%;
+}
+
+.product-list--flat .product-list__item {
+    width: calc(33.33% - 20px);
+}
